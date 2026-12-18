@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="680" viewBox="0 0 1100 680">
+<rect width="1100" height="680" fill="#e8eef5"/>
+<rect x="40" y="35" width="1020" height="610" rx="20" fill="#fff" stroke="#c9d4e0"/>
+<path d="M60 35h980q20 0 20 20v44H40V55q0-20 20-20" fill="#15283e"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<rect x="64" y="52" width="32" height="32" rx="8" fill="#29b7a5"/><path d="M72 63h16v10H72z M76 67h8" fill="none" stroke="#fff" stroke-width="2"/>
+<text x="108" y="75" font-size="20" font-weight="600" fill="white">Currency Authentication</text>
+<circle cx="1000" cy="67" r="5" fill="#57d7ad"/><text x="1011" y="72" font-size="12" fill="#dce7f1">Ready</text>
+<text x="68" y="141" font-size="28" font-weight="700" fill="#182d44">Banknote checker</text>
+<text x="68" y="166" font-size="15" fill="#52677b">Choose an image to analyze and view the model prediction.</text>
+<rect x="68" y="190" width="570" height="390" rx="14" fill="#f7f9fc" stroke="#d6dfe9"/>
+<text x="90" y="222" font-size="18" font-weight="600" fill="#20364d">Image preview</text>
+<rect x="90" y="240" width="526" height="240" rx="10" fill="#e8eef4"/>
+<g transform="translate(145 278) rotate(-3 205 75)">
+<rect width="410" height="150" rx="7" fill="#d9c794" stroke="#ac9256" stroke-width="2"/>
+<rect x="10" y="10" width="390" height="130" rx="4" fill="none" stroke="#ad9359"/>
+<g stroke="#bda770" fill="none" opacity=".8"><ellipse cx="212" cy="75" rx="59" ry="58"/><ellipse cx="212" cy="75" rx="51" ry="52"/><ellipse cx="212" cy="75" rx="43" ry="46"/><path d="M18 105 Q90 50 155 105 T290 105 T394 105 M18 113 Q90 58 155 113 T290 113 T394 113 M18 121 Q90 66 155 121 T290 121 T394 121"/></g>
+<text x="24" y="42" font-size="25" font-weight="700" fill="#766137">SAMPLE</text><text x="24" y="75" font-size="14" fill="#766137">Banknote image</text>
+<text x="297" y="128" font-size="18" font-weight="700" fill="#766137">DEMO</text></g>
+<rect x="90" y="503" width="165" height="43" rx="8" fill="#176b81"/><text x="172" y="530" font-size="15" font-weight="600" text-anchor="middle" fill="white">Choose image</text>
+<text x="269" y="530" font-size="14" fill="#52677b">sample_note.jpg</text>
+<rect x="658" y="190" width="374" height="390" rx="14" fill="#fff" stroke="#d6dfe9"/>
+<text x="682" y="224" font-size="18" font-weight="600" fill="#20364d">Analysis result</text>
+<rect x="682" y="244" width="326" height="105" rx="10" fill="#e3f5ed"/>
+<circle cx="712" cy="277" r="15" fill="#20845f"/><path d="m704 277 6 6 10-12" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<text x="737" y="282" font-size="22" font-weight="700" fill="#176546">Likely genuine</text>
+<text x="702" y="326" font-size="14" fill="#346a55">Example model prediction</text>
+<text x="682" y="383" font-size="15" fill="#52677b">Model confidence</text><text x="1008" y="383" font-size="16" text-anchor="end" font-weight="600" fill="#20364d">92%</text>
+<rect x="682" y="397" width="326" height="10" rx="5" fill="#e3e9ef"/><rect x="682" y="397" width="300" height="10" rx="5" fill="#20845f"/>
+<text x="682" y="444" font-size="14" fill="#52677b">Predictions can be incorrect.</text><text x="682" y="464" font-size="14" fill="#52677b">Review notes through official channels.</text>
+<rect x="682" y="500" width="326" height="46" rx="8" fill="#176b81"/><text x="845" y="529" font-size="16" font-weight="600" text-anchor="middle" fill="white">Analyze image</text>
+<text x="68" y="615" font-size="13" fill="#60758a">Interface concept · Sample data</text>
+</g></svg>
